@@ -65,6 +65,10 @@ export async function buildApp() {
   await app.register(import('./routes/dms/index.js'), { prefix: '/api' });
   await app.register(import('./routes/uploads/index.js'), { prefix: '/api' });
 
+  // Campaign data-collection module (authenticated API + opt-in public forms)
+  await app.register(import('./routes/campaigns/index.js'), { prefix: '/api' });
+  await app.register(import('./routes/campaigns/public.js'), { prefix: '/public' });
+
   setErrorHandler(app);
 
   return app;

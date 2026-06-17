@@ -10,7 +10,9 @@
     "start": "node dist/server.js",
     "db:generate": "tsx node_modules/drizzle-kit/bin.cjs generate",
     "db:migrate": "tsx node_modules/drizzle-kit/bin.cjs migrate",
-    "db:migrate:prod": "node dist/db/migrate.js"
+    "db:migrate:prod": "node dist/db/migrate.js",
+    "db:seed:campaign": "tsx src/db/seed-campaign.ts",
+    "test": "vitest run"
   },
   "keywords": [],
   "author": "",
